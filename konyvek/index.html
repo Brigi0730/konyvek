@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Könyvkereső</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="kereso">
+        <h1>Könyvkereső</h1>
+
+        <label for="cim">Könyv címe:</label>
+        <input type="text" id="cim" placeholder="pl. Egri csillagok">
+
+        <label for="szerzo">Szerző neve:</label>
+        <input type="text" id="szerzo" placeholder="pl. Molnár Ferenc">
+
+        <button onclick="kereses()">Keresés</button>
+    </div>
+
+    <div class="talalat">
+        <h2>Eredmény</h2>
+        <div id="eredmeny">
+            Itt jelenik meg a keresés eredménye.
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
